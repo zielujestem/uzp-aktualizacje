@@ -1,4 +1,4 @@
 ﻿# UZP - UltraZajebistaPrzeglądarka
 
-Pobierz instalator: [UZP-Setup.exe](UZP-Setup.exe) (wersja 2.8)
+Pobierz instalator: [UZP-Setup.exe](UZP-Setup.exe) (wersja 2.9)
 
