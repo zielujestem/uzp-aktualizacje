@@ -1,7 +1,7 @@
 {
-    "version":  "2.7",
+    "version":  "2.8",
     "url":  "https://raw.githubusercontent.com/zielujestem/uzp-aktualizacje/main/UZP-Setup.exe",
-    "sha256":  "b3f94056f13764f99c12c94636bf8ca42362e28d718a00aaf4dd2452c5efea0e",
-    "notes":  "UZP Engine: nowoczesny CSS (is/has, siatka, calc), do 9x szybszy CSS, GitHub i Wikipedia prawie jak w Chrome, okragle obrazki, szybszy start silnika",
-    "date":  "2026-11-26"
+    "sha256":  "a099023a9b2a5fb5bf4caff88d0b754f33ea140d200469b2f1ed64eb7cc32695",
+    "notes":  "Płynne przeciąganie kart z animacją, wyciąganie karty do nowego okna, przenoszenie kart między oknami UZP",
+    "date":  "2026-12-05"
 }
