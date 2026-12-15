@@ -1,7 +1,7 @@
 {
-    "version":  "3.1",
+    "version":  "3.2",
     "url":  "https://raw.githubusercontent.com/zielujestem/uzp-aktualizacje/main/UZP-Setup.exe",
-    "sha256":  "759b2800da94d99da5d50f8dc97188634fb9cc6c65e448529366855b72451386",
-    "notes":  "Facebook: koniec z kartami \u0027Wystąpił błąd\u0027 na tablicy. Zablokowane nowe okna pokazują pasek Otwórz / Zawsze na tej stronie (strony z pobieraniem). Nowy dymek pobierania w rogu zamiast panelu. Płynne animacje okienek.",
+    "sha256":  "7fc4563148ae76210c97ea16993e43064bdebdc8c11f88ddf9718d3e31c16bf3",
+    "notes":  "Płynne animacje okienek (dymek pobierania, panel Pobrane) w pełnym odświeżaniu ekranu - 144 Hz i więcej, bez szarpania.",
     "date":  "2026-12-15"
 }
