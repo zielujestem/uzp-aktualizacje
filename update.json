@@ -1,7 +1,7 @@
 {
-    "version":  "2.9",
+    "version":  "3.0",
     "url":  "https://raw.githubusercontent.com/zielujestem/uzp-aktualizacje/main/UZP-Setup.exe",
-    "sha256":  "c6ae0e47d6f55a888a008f8ef7af1404e6b7c456fd87e65076e09da70bd0f41e",
-    "notes":  "Nowe menu trzech kropek, styl Cloud z chmurkowymi kartami, ładniejsze karty Aurora, przyciski okna w stylu macOS (z animacjami, po lewej lub prawej), uporządkowane Motywy",
-    "date":  "2026-12-05"
+    "sha256":  "ba2d56260e01978e2cbc7c1c72f9582f7b9395fe65f7332491f78e7411134777",
+    "notes":  "3 nowe ciemne style: Premium (czern i zloto), Lawa i Glebina",
+    "date":  "2026-12-15"
 }
