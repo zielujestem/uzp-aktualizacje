@@ -1,7 +1,7 @@
 {
-    "version":  "3.2",
+    "version":  "3.3",
     "url":  "https://raw.githubusercontent.com/zielujestem/uzp-aktualizacje/main/UZP-Setup.exe",
-    "sha256":  "7fc4563148ae76210c97ea16993e43064bdebdc8c11f88ddf9718d3e31c16bf3",
-    "notes":  "Płynne animacje okienek (dymek pobierania, panel Pobrane) w pełnym odświeżaniu ekranu - 144 Hz i więcej, bez szarpania.",
+    "sha256":  "ab79e2b69e8a3a846b923d63788f465ffc378e79e7cdf2e7bf61fab5675cebbe",
+    "notes":  "Przenoszenie UZP na inny komputer: plik .uzp ze wszystkim (historia, hasła, zakładki, karty, ustawienia), zaszyfrowany PIN-em (scrypt + AES-256 + HMAC). Wskaźnik siły PIN-u.",
     "date":  "2026-12-15"
 }
