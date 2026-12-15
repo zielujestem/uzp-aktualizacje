@@ -13,14 +13,12 @@ Instalator nie potrzebuje uprawnień administratora. UZP instaluje się tylko dl
 
 Windows SmartScreen może pokazać „System Windows ochronił ten komputer”. **Nie oznacza to wirusa.** Tak samo reaguje na każdy program bez płatnego certyfikatu wydawcy, który kosztuje kilkaset euro rocznie, a UZP to projekt hobbystyczny. Żeby uruchomić: **Więcej informacji → Uruchom mimo to**.
 
-Co UZP robi, a czego nie:
+Co warto wiedzieć:
 
-| | |
-|---|---|
-| ✅ | Łączy się tylko ze stronami, które otwierasz, z GitHubem (sprawdzanie aktualizacji, listy filtrów reklam) i z Google, ale tylko jeśli sam włączysz synchronizację |
-| ✅ | Twoje dane (historia, hasła, karty) zostają na Twoim komputerze, zaszyfrowane kontem Windows (DPAPI) |
-| ❌ | Brak telemetrii, śledzenia, reklam i zbierania danych |
-| ❌ | Nie wymaga administratora, nie instaluje sterowników ani usług w tle |
+- ✅ **Zero telemetrii**: żadnego śledzenia, reklam ani zbierania danych
+- ✅ Łączy się tylko ze stronami, które otwierasz, z GitHubem (sprawdzanie aktualizacji, listy filtrów reklam) i z Google, ale tylko jeśli sam włączysz synchronizację
+- ✅ Twoje dane (historia, hasła, karty) zostają na Twoim komputerze, zaszyfrowane kontem Windows (DPAPI)
+- ✅ Działa bez administratora: nie instaluje sterowników ani usług w tle
 
 ### 🔍 Sprawdź, czy plik jest oryginalny
 
